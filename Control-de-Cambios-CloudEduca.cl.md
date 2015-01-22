@@ -2,7 +2,7 @@
 
 ### Fecha de deployment: 
 2015-01-20
-### Versión:  
+##### Versión:  
 0.6.11
 ### Versión anterior: 
 0.6
