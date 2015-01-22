@@ -4,7 +4,7 @@
 
 /** http://www.juntadeandalucia.es/servicios/madeja/contenido/libro-pautas/148
 
-/****************************************************************************
+/------------------------------------------------------------
 /** Notacion:
 /** major.minor.bug
 
