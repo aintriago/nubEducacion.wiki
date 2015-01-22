@@ -5,7 +5,7 @@
 /** http://www.juntadeandalucia.es/servicios/madeja/contenido/libro-pautas/148
 
 ------------------------------------------------------------
-#### Notacion:
+##### Notacion:
  _**[major.minor.bug]**_
 - **major**: indica la versión principal del software, consistiendo en un conjunto de funcionalidades concretas que son recogidas y cubiertas en dicha versión.
 - **minor**: indican funcionalidad menor cubierta en la versión de software entregada.
@@ -19,10 +19,8 @@
 ##### Cambios en esta version:
 [- [Bug] Correción defecto #4](https://github.com/aintriago/nubEducacion/issues/4)
 
-/*****************************************************************************************/
-###Versiones Anteriores:
-/*****************************************************************************************/
-##### Versión anterior: 
+------------------------------------------------------------
+#### Versiones Anteriores:
 ##### 0.6.11
 Cambios en version 0.6.1
 - [Bug] Correccion de bug #1 [GitHub]
@@ -31,7 +29,6 @@ Cambios en version 0.6.1
 - [Minor] Se parametrizan los textos de los tutoriales que maneja la aplicacion.
 
 
-##### Mejoras implementadas con respecto a la versión anterior:
 
-##### Defectos solucionados en esta versión:
+##### Defectos solucionados en esa versión:
 [Issue n°1](https://github.com/aintriago/nubEducacion/issues/1)
