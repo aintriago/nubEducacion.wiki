@@ -7,9 +7,9 @@
 ------------------------------------------------------------
 /** Notacion:
  _**[major.minor.bug]**_
-- major: indica la versión principal del software, consistiendo en un conjunto de funcionalidades concretas que son recogidas y cubiertas en dicha versión.
-- minor: indican funcionalidad menor cubierta en la versión de software entregada.
-- bug: se modifican cuando hay revisiones de código ante fallos de la aplicación.
+- **major**: indica la versión principal del software, consistiendo en un conjunto de funcionalidades concretas que son recogidas y cubiertas en dicha versión.
+- **minor**: indican funcionalidad menor cubierta en la versión de software entregada.
+- **bug**: se modifican cuando hay revisiones de código ante fallos de la aplicación.
 
 /***************************************************************************************
 
