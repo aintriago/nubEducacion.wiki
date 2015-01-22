@@ -1,6 +1,6 @@
 ##Bienvenido a la wiki del proyecto nubEducacion !
 
-##### 1.  Ver un [DEMO](cloudeduca.cl/demo) (use las credenciales X/Y para loguearse a la demo)
+##### 1.  Ver un [DEMO](http://cloudeduca.cl/demo) (use las credenciales X/Y para loguearse a la demo)
 ##### 2.  Ir a [Control de Cambios](https://github.com/aintriago/nubEducacion/wiki/Control-de-Cambios-CloudEduca.cl).
 ##### 3.  Registrar un [Defecto(bug)](https://github.com/aintriago/nubEducacion/issues/new) en la aplicación
 ##### 4.  Para más información, [CONTACTENOS !](mailto:contacto@cloudeduca.cl)
