@@ -26,5 +26,5 @@ Cambios en version 0.6.1
 * [ [Bug] Correccion de defecto #1 [GitHub]](https://github.com/aintriago/nubEducacion/issues/1)
 * [ [Bug] Correccion de defecto #2 [GitHub]](https://github.com/aintriago/nubEducacion/issues/2)
 * [ [Bug] Correccion de defecto #3 [GitHub]](https://github.com/aintriago/nubEducacion/issues/3)
-https://github.com/aintriago/nubEducacion/issues/3
+
 * [Minor] Se parametrizan los textos de los tutoriales que maneja la aplicacion.
