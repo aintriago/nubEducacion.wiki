@@ -1,5 +1,5 @@
-# Bienvenido a la wiki del control de cambios!
-/** Version: 0.6.2
+## Bienvenido a la wiki del control de cambios de CloudEduca.cl!
+/** Version actual: 0.6.2
 /** Para conocer mas acerca del versionado
 /** http://www.juntadeandalucia.es/servicios/madeja/contenido/libro-pautas/148
 
