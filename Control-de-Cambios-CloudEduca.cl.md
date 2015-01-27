@@ -22,6 +22,7 @@
 [- [Bug] Correción defecto #6](https://github.com/aintriago/nubEducacion/issues/6)
 
 [- [Bug] Correción defecto #7](https://github.com/aintriago/nubEducacion/issues/7)
+
 ------------------------------------------------------------
 #### Versiones Anteriores:
 ##### 0.6.11
