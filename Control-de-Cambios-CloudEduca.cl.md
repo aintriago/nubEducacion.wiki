@@ -14,11 +14,12 @@
 ------------------------------------------------------------
 
 ##### Fecha de último deployment: 
-2015-01-20
+2015-01-26
 
 ##### Cambios en esta version:
 [- [Bug] Correción defecto #4](https://github.com/aintriago/nubEducacion/issues/4)
-
+[- [Bug] Correción defecto #6](https://github.com/aintriago/nubEducacion/issues/6)
+[- [Bug] Correción defecto #7](https://github.com/aintriago/nubEducacion/issues/7)
 ------------------------------------------------------------
 #### Versiones Anteriores:
 ##### 0.6.11
