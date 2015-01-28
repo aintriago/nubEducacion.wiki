@@ -7,4 +7,4 @@
 ##### 4.  Para más información, [CONTACTENOS !](mailto:contacto@cloudeduca.cl)
  
 --------------------------------------------------------------------------
-![Logo](https://cloudeduca.cl/Demo/Images/Logo.png)
+![Logo](https://cloudeduca.cl/Demo/images/Logo.png)
