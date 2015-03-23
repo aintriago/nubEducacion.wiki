@@ -5,6 +5,6 @@
 ##### 3.  Registrar un [Defecto(bug)](https://github.com/aintriago/nubEducacion/issues/new) en la aplicación.
    PD: Utilice la [plantilla de defectos](https://drive.google.com/open?id=0B1icHaGYMq3PdUFTQlRBRzYyZ2s&authuser=0) que hemos definido para levantar defectos y la [plantilla de RFEs](https://drive.google.com/open?id=0B1icHaGYMq3PanZ4RkJISFM3LVU&authuser=0) para sugerir mejoras a la aplicación.
 ##### 4.  Para más información, [CONTACTENOS !](mailto:contacto@cloudeduca.cl)
- 
+[FACEBOOK](https://www.facebook.com/cloudEduca)
 --------------------------------------------------------------------------
 ![Logo](http://cloudeduca.cl/Demo/images/Logo.png)
